@@ -1,0 +1,23 @@
+{
+  "task_id": "valve-3cc13252",
+  "source_repo": "hydro-dev/Hydro",
+  "base_commit": "3cc13252e88bdfe36b3aa7599d2b31cf25d5be98",
+  "license": "AGPL-3.0-only",
+  "language": "js_ts",
+  "task_type": "bug_fix",
+  "output_contract": "replacement_region",
+  "target_file": "states/before.ts",
+  "target_region": {
+    "strategy": "line_range",
+    "start_line": 27,
+    "end_line": 27
+  },
+  "apply_strategy": "replace",
+  "FAIL_TO_PASS": [
+    "tests/fail2pass.ts::test_legacy_in_suffix_cases_get_numeric_ids"
+  ],
+  "PASS_TO_PASS": [
+    "tests/pass2pass.ts::test_plain_numbered_input_output_pairs_still_parse",
+    "tests/pass2pass.ts::test_subtask_prefixed_pairs_still_parse"
+  ]
+}
